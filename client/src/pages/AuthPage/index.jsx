@@ -134,6 +134,19 @@ const AuthPage = () => {
             </div>
             <span>or use your email for registration</span> */}
             {/* <input type="text" placeholder="Name" /> */}
+            {/* <div className="social-container">
+              <a href="#" className="social">
+                <i className="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" className="social">
+                <i className="fab fa-google-plus-g"></i>
+              </a>
+              <a href="#" className="social">
+                <i className="fab fa-linkedin-in"></i>
+              </a>
+            </div>
+            <span>or use your email for registration</span> */}
+            {/* <input type="text" placeholder="Name" /> */}
             <input
               type="email"
               placeholder="Email"
